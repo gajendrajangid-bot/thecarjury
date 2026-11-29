@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:06:24 +0530</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:57:04 +0530</lastBuildDate>
+    <item>
+      <title>EV Sales October 2026: Tata Punch EV Breaks 5,000, Market Up 75%</title>
+      <link>https://www.thecarjury.com/news/electric-car-sales-october-2026-tata-punch-ev-leads/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/electric-car-sales-october-2026-tata-punch-ev-leads/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:56:59 +0530</pubDate>
+      <description>Electric car sales in India jumped 75% YoY to 39,170 units in October 2026, led by Tata Punch EV&amp;#x27;s record 5,060 dispatches.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Hyundai Ioniq P Debuts January 16: Nexon EV And Syros EV On Notice</title>
       <link>https://www.thecarjury.com/news/hyundai-ioniq-p-sub-4m-electric-suv-january-16-debut/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/hyundai-ioniq-p-india-entry-ev-january-2027/</guid>
       <pubDate>Thu, 29 Oct 2026 17:54:52 +0530</pubDate>
       <description>Hyundai confirms Ioniq P as its made-for-India compact EV, due January 2027 to rival the Tata Nexon EV and Kia Syros EV. Our take.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Diwali 2026 compact SUV deals: Kylaq leads with Rs 90,000 off, Nexon follows</title>
-      <link>https://www.thecarjury.com/news/diwali-2026-compact-suv-discounts-kylaq-nexon-fronx/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/diwali-2026-compact-suv-discounts-kylaq-nexon-fronx/</guid>
-      <pubDate>Thu, 29 Oct 2026 09:07:06 +0530</pubDate>
-      <description>Skoda Kylaq tops Diwali 2026 compact SUV discounts at Rs 90,000, with Tata Nexon, Maruti Fronx and others also running benefits. Our take.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
