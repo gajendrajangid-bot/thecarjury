@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:05:55 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:58:28 +0530</lastBuildDate>
+    <item>
+      <title>2027 Tata Nexon Spied: Sierra-Style Face For The Next-Gen Bestseller</title>
+      <link>https://www.thecarjury.com/news/2027-tata-nexon-spied-sierra-design-cues/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/2027-tata-nexon-spied-sierra-design-cues/</guid>
+      <pubDate>Mon, 30 Nov 2026 17:58:19 +0530</pubDate>
+      <description>The next-generation Tata Nexon has been spied with Sierra-inspired horizontal lighting, rear disc brakes and a fresh fascia. Here is what we know.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>EV Sales October 2026: Tata Punch EV Breaks 5,000, Market Up 75%</title>
       <link>https://www.thecarjury.com/news/electric-car-sales-october-2026-tata-punch-ev-leads/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/diwali-2026-hatchback-deals-tiago-ev-citroen-c3/</guid>
       <pubDate>Fri, 30 Oct 2026 08:56:22 +0530</pubDate>
       <description>Diwali 2026 hatchback offers headlined by Tata Tiago EV benefits up to Rs 1.45 lakh and Citroen C3 discounts up to Rs 1.18 lakh. Our take.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Hyundai Ioniq P: Entry EV For India Confirmed, Nexon EV In Crosshairs</title>
-      <link>https://www.thecarjury.com/news/hyundai-ioniq-p-india-entry-ev-january-2027/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/hyundai-ioniq-p-india-entry-ev-january-2027/</guid>
-      <pubDate>Thu, 29 Oct 2026 17:54:52 +0530</pubDate>
-      <description>Hyundai confirms Ioniq P as its made-for-India compact EV, due January 2027 to rival the Tata Nexon EV and Kia Syros EV. Our take.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
