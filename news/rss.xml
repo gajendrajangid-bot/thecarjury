@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:06:16 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:04:43 +0530</lastBuildDate>
+    <item>
+      <title>Toyota India Sales Slip To 25,283 In Nov 2026, Down 16% YoY</title>
+      <link>https://www.thecarjury.com/news/toyota-india-sales-november-2026-decline/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/toyota-india-sales-november-2026-decline/</guid>
+      <pubDate>Tue, 01 Dec 2026 18:04:37 +0530</pubDate>
+      <description>Toyota Kirloskar&amp;#x27;s November 2026 domestic sales fell 15.96% to 25,283 units, with exports down 58% as total volumes dropped 20.5% year-on-year.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>2027 Tata Nexon Spied: Sierra-Style Face For The Next-Gen Bestseller</title>
       <link>https://www.thecarjury.com/news/2027-tata-nexon-spied-sierra-design-cues/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/toyota-next-gen-1-5-hybrid-engine-india-impact/</guid>
       <pubDate>Sat, 31 Oct 2026 09:06:33 +0530</pubDate>
       <description>Toyota reveals a new 1.5-litre four-cylinder hybrid engine targeting 15% better fuel economy. Here is what it means for Hyryder and Grand Vitara buyers.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Diwali Hatchback Deals: Tiago EV, Citroen C3 Lead The Discount Chart</title>
-      <link>https://www.thecarjury.com/news/diwali-2026-hatchback-deals-tiago-ev-citroen-c3/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/diwali-2026-hatchback-deals-tiago-ev-citroen-c3/</guid>
-      <pubDate>Fri, 30 Oct 2026 08:56:22 +0530</pubDate>
-      <description>Diwali 2026 hatchback offers headlined by Tata Tiago EV benefits up to Rs 1.45 lakh and Citroen C3 discounts up to Rs 1.18 lakh. Our take.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
