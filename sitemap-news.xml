@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/2027-tata-nexon-spied-sierra-design-cues/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T17:58:19+05:30</news:publication_date>
-      <news:title>2027 Tata Nexon Spied: Sierra-Style Face For The Next-Gen Bestseller</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/renault-duster-1-3-mpfi-turbo-tce-140-manual-leak/</loc>
     <lastmod>2026-12-02</lastmod>
     <news:news>
@@ -23,6 +11,18 @@
       </news:publication>
       <news:publication_date>2026-12-02T09:07:55+05:30</news:publication_date>
       <news:title>Renault Duster TCe 140 MPFI Turbo Leaks In Owner's Manual, Launch Imminent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thecarjury.com/news/renault-india-november-2026-sales-up-11-percent-duster-hybrid/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:39:04+05:30</news:publication_date>
+      <news:title>Renault India Sales Climb 11.2% In November, Duster Hybrid Does The Heavy Lifting</news:title>
     </news:news>
   </url>
   <url>
