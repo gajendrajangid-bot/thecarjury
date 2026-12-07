@@ -2,39 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/renault-duster-1-3-mpfi-turbo-tce-140-manual-leak/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://www.thecarjury.com/news/tata-ev-discounts-december-2026-nexon-harrier-curvv-sierra/</loc>
+    <lastmod>2026-12-07</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-02T09:07:55+05:30</news:publication_date>
-      <news:title>Renault Duster TCe 140 MPFI Turbo Leaks In Owner's Manual, Launch Imminent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thecarjury.com/news/renault-india-november-2026-sales-up-11-percent-duster-hybrid/</loc>
-    <lastmod>2026-12-02</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:39:04+05:30</news:publication_date>
-      <news:title>Renault India Sales Climb 11.2% In November, Duster Hybrid Does The Heavy Lifting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thecarjury.com/news/toyota-india-sales-november-2026-decline/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T18:04:37+05:30</news:publication_date>
-      <news:title>Toyota India Sales Slip To 25,283 In Nov 2026, Down 16% YoY</news:title>
+      <news:publication_date>2026-12-07T17:57:44+05:30</news:publication_date>
+      <news:title>Tata Piles On EV Discounts Up To Rs 3.35 Lakh As Year-End Inventory Pressure Builds</news:title>
     </news:news>
   </url>
 </urlset>
