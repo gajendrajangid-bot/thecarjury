@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thecarjury.com/news/mahindra-xev-9e-stiluxe-launch-december-8-2026/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:04:31+05:30</news:publication_date>
+      <news:title>Mahindra XEV 9e Stiluxe Lands Tomorrow: Brown Cabin, Boss Mode Front Seat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thecarjury.com/news/tata-ev-discounts-december-2026-nexon-harrier-curvv-sierra/</loc>
     <lastmod>2026-12-07</lastmod>
     <news:news>
