@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:06:33 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:13:13 +0530</lastBuildDate>
+    <item>
+      <title>Tata Aims For 1 Lakh Cars A Month By FY28, Punch Alone Targets 28k</title>
+      <link>https://www.thecarjury.com/news/tata-motors-1-lakh-cars-per-month-fy28-capacity-plan/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/tata-motors-1-lakh-cars-per-month-fy28-capacity-plan/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:13:08 +0530</pubDate>
+      <description>Tata Motors plans to ramp up to 1 lakh units per month by FY28, led by Punch at 28k, with Sanand, Ranjangaon and Pune plants expanding.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>2027 Hyundai Santa Fe Facelift Debuts Globally, India Still Gets Nothing</title>
       <link>https://www.thecarjury.com/news/2027-hyundai-santa-fe-facelift-global-debut/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/next-gen-kia-sonet-spied-high-altitude-testing-himalayas/</guid>
       <pubDate>Tue, 03 Nov 2026 08:51:58 +0530</pubDate>
       <description>The next-generation Kia Sonet has been spied testing in the Himalayas with new LEDs, fresh doors and a new platform. Here is what we know and why it matters.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Honda India October 2026 Sales Up 19%, But The Base Is Still Tiny</title>
-      <link>https://www.thecarjury.com/news/honda-cars-india-october-2026-sales-elevate/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/honda-cars-india-october-2026-sales-elevate/</guid>
-      <pubDate>Mon, 02 Nov 2026 18:11:13 +0530</pubDate>
-      <description>Honda Cars India sold 7,609 units domestically in October 2026, up 19% YoY and 70% MoM. The Car Jury on what the Elevate-led bounce really means.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
