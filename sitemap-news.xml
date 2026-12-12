@@ -3,7 +3,7 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://www.thecarjury.com/news/tata-motors-1-lakh-cars-per-month-fy28-capacity-plan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
@@ -11,6 +11,18 @@
       </news:publication>
       <news:publication_date>2026-12-10T09:13:08+05:30</news:publication_date>
       <news:title>Tata Aims For 1 Lakh Cars A Month By FY28, Punch Alone Targets 28k</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thecarjury.com/news/tata-punch-9-lakh-sales-milestone-five-years/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T08:54:22+05:30</news:publication_date>
+      <news:title>Tata Punch Hits 9 Lakh Sales In Under 5 Years, Fastest SUV To The Mark</news:title>
     </news:news>
   </url>
 </urlset>

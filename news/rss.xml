@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:06:01 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:54:28 +0530</lastBuildDate>
+    <item>
+      <title>Tata Punch Hits 9 Lakh Sales In Under 5 Years, Fastest SUV To The Mark</title>
+      <link>https://www.thecarjury.com/news/tata-punch-9-lakh-sales-milestone-five-years/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/tata-punch-9-lakh-sales-milestone-five-years/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:54:22 +0530</pubDate>
+      <description>Tata Punch becomes the fastest SUV in India to cross 9 lakh cumulative sales in under five years, averaging one unit every two minutes.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Tata Aims For 1 Lakh Cars A Month By FY28, Punch Alone Targets 28k</title>
       <link>https://www.thecarjury.com/news/tata-motors-1-lakh-cars-per-month-fy28-capacity-plan/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/nissan-magnite-gravite-free-cng-kit-festive-offer-november-2026/</guid>
       <pubDate>Wed, 04 Nov 2026 20:59:30 +0530</pubDate>
       <description>Nissan is bundling government-approved CNG retrofit kits worth up to Rs 85,999 free on Magnite and Gravite bookings made before November 16, 2026.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Next-Gen Kia Sonet Caught Testing in the Himalayas: New Platform, Not a Facelift</title>
-      <link>https://www.thecarjury.com/news/next-gen-kia-sonet-spied-high-altitude-testing-himalayas/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/next-gen-kia-sonet-spied-high-altitude-testing-himalayas/</guid>
-      <pubDate>Tue, 03 Nov 2026 08:51:58 +0530</pubDate>
-      <description>The next-generation Kia Sonet has been spied testing in the Himalayas with new LEDs, fresh doors and a new platform. Here is what we know and why it matters.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
