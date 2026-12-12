@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/2027-hyundai-santa-fe-facelift-global-debut/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T17:52:44+05:30</news:publication_date>
-      <news:title>2027 Hyundai Santa Fe Facelift Debuts Globally, India Still Gets Nothing</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/tata-motors-1-lakh-cars-per-month-fy28-capacity-plan/</loc>
     <lastmod>2026-12-10</lastmod>
     <news:news>
