@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:54:28 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:50:27 +0530</lastBuildDate>
+    <item>
+      <title>Renault Duster Doubles in November, Nissan Tekton Hits New Low</title>
+      <link>https://www.thecarjury.com/news/renault-nissan-sales-november-2026-duster-tekton/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/renault-nissan-sales-november-2026-duster-tekton/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:50:20 +0530</pubDate>
+      <description>Renault and Nissan dispatched 6,799 units in November 2026. Duster jumped 124% on hybrid launch, Tekton fell to 194. Our read on the alliance.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Tata Punch Hits 9 Lakh Sales In Under 5 Years, Fastest SUV To The Mark</title>
       <link>https://www.thecarjury.com/news/tata-punch-9-lakh-sales-milestone-five-years/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/toyota-innova-crysta-price-hike-november-2026/</guid>
       <pubDate>Thu, 05 Nov 2026 08:51:34 +0530</pubDate>
       <description>Toyota has hiked Innova Crysta prices by Rs 22,000 to Rs 33,000 across the G, GX, GX+, VX and ZX trims from November 2026, with no new features.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Nissan Throws In Free CNG Kits On Magnite And Gravite, Worth Up To Rs 86,000</title>
-      <link>https://www.thecarjury.com/news/nissan-magnite-gravite-free-cng-kit-festive-offer-november-2026/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/nissan-magnite-gravite-free-cng-kit-festive-offer-november-2026/</guid>
-      <pubDate>Wed, 04 Nov 2026 20:59:30 +0530</pubDate>
-      <description>Nissan is bundling government-approved CNG retrofit kits worth up to Rs 85,999 free on Magnite and Gravite bookings made before November 16, 2026.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
