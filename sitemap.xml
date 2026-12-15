@@ -18,6 +18,10 @@
   </sitemap>
   <sitemap>
     <loc>https://www.thecarjury.com/sitemap-news-archive.xml</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.thecarjury.com/sitemap-news.xml</loc>
+    <lastmod>2026-12-15</lastmod>
   </sitemap>
 </sitemapindex>

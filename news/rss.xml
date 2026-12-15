@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:06:09 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:12:14 +0530</lastBuildDate>
+    <item>
+      <title>Hyundai Hikes Prices Again: Up To Rs 30,000 From January 2027</title>
+      <link>https://www.thecarjury.com/news/hyundai-january-2027-price-hike-up-to-30000/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/hyundai-january-2027-price-hike-up-to-30000/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:12:08 +0530</pubDate>
+      <description>Hyundai India will raise prices across its lineup from January 2027 by up to Rs 30,000, its fifth hike in roughly a year. Our take.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Renault Duster Doubles in November, Nissan Tekton Hits New Low</title>
       <link>https://www.thecarjury.com/news/renault-nissan-sales-november-2026-duster-tekton/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/toyota-innova-crysta-limo-edition-launch-price-india/</guid>
       <pubDate>Thu, 05 Nov 2026 17:53:51 +0530</pubDate>
       <description>Toyota launches the Innova Crysta Limo Edition at Rs 19.95 lakh ex-showroom, based on the GX-SLF trim and aimed squarely at commercial fleet operators.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Toyota Innova Crysta Gets Up To Rs 33,000 Price Hike, Nothing New In Return</title>
-      <link>https://www.thecarjury.com/news/toyota-innova-crysta-price-hike-november-2026/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/toyota-innova-crysta-price-hike-november-2026/</guid>
-      <pubDate>Thu, 05 Nov 2026 08:51:34 +0530</pubDate>
-      <description>Toyota has hiked Innova Crysta prices by Rs 22,000 to Rs 33,000 across the G, GX, GX+, VX and ZX trims from November 2026, with no new features.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
