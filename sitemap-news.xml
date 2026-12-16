@@ -13,4 +13,16 @@
       <news:title>Hyundai Hikes Prices Again: Up To Rs 30,000 From January 2027</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://www.thecarjury.com/news/tata-4000-crore-sanand-expansion-2028/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:02:48+05:30</news:publication_date>
+      <news:title>Tata Commits Rs 4,000 Crore To New Sanand Plant, Targets 13 Lakh Units By FY31</news:title>
+    </news:news>
+  </url>
 </urlset>
