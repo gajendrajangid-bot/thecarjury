@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:06:19 +0530</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:06:09 +0530</lastBuildDate>
+    <item>
+      <title>Maruti Y43 EV Spied Charging: Arena's Shot at the Punch EV</title>
+      <link>https://www.thecarjury.com/news/maruti-y43-ev-spied-charging-sub-4m-punch-rival/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/maruti-y43-ev-spied-charging-sub-4m-punch-rival/</guid>
+      <pubDate>Fri, 18 Dec 2026 18:06:03 +0530</pubDate>
+      <description>Maruti&amp;#x27;s sub-4m Y43 EV has been spied plugged into a public charger, confirming the Arena-bound electric is testing against Tata Punch EV and XUV3XO EV.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Tata Commits Rs 4,000 Crore To New Sanand Plant, Targets 13 Lakh Units By FY31</title>
       <link>https://www.thecarjury.com/news/tata-4000-crore-sanand-expansion-2028/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/renault-duster-hybrid-deliveries-begin-hyderabad/</guid>
       <pubDate>Sat, 07 Nov 2026 09:13:44 +0530</pubDate>
       <description>Renault Duster Strong Hybrid E-Tech 160 deliveries begin from Hyderabad, three weeks after the Rs 16.99 lakh launch. TCJ&amp;#x27;s take on whether to buy.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Tata Says iRA App Holes Plugged After CERT-In Flags High-Severity Flaws</title>
-      <link>https://www.thecarjury.com/news/tata-ira-app-security-vulnerabilities-cert-in-fix/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/tata-ira-app-security-vulnerabilities-cert-in-fix/</guid>
-      <pubDate>Fri, 06 Nov 2026 09:19:05 +0530</pubDate>
-      <description>Tata Motors says iRA 2.0 and iRA.ev app vulnerabilities flagged by CERT-In have been patched via August and September 2026 updates. Our take inside.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
