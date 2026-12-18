@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/hyundai-january-2027-price-hike-up-to-30000/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:12:08+05:30</news:publication_date>
-      <news:title>Hyundai Hikes Prices Again: Up To Rs 30,000 From January 2027</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/tata-4000-crore-sanand-expansion-2028/</loc>
     <lastmod>2026-12-16</lastmod>
     <news:news>
