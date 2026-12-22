@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:07:01 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:50:33 +0530</lastBuildDate>
+    <item>
+      <title>Maruti's Y2V Sub-4m Electric SUV Lands H2 2027: First Arena EV, Tour Fleet Likely</title>
+      <link>https://www.thecarjury.com/news/maruti-y2v-sub-4m-electric-suv-h2-2027-arena-tour/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/maruti-y2v-sub-4m-electric-suv-h2-2027-arena-tour/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:50:26 +0530</pubDate>
+      <description>Maruti&amp;#x27;s sub-4m electric SUV, codenamed Y2V, will launch in H2 2027 as the first Arena EV and a likely Tour fleet variant.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>Tata Sierra vs Foxconn Model A+: Madras HC Hands Tata Early Win on Design Copy Claim</title>
       <link>https://www.thecarjury.com/news/tata-sierra-foxconn-model-a-plus-madras-high-court-injunction/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/renault-duster-1-3-mpfi-turbo-petrol-cheaper-variant/</guid>
       <pubDate>Mon, 09 Nov 2026 12:01:39 +0530</pubDate>
       <description>Renault is readying a 1.3L MPFi turbo petrol Duster that could undercut the TGDi by up to Rs 1.5 lakh. The Car Jury&amp;#x27;s verdict on whether it fixes the sales problem.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>EV Sales Oct 2026: Tata Holds, Mahindra and MG Surge 76% YoY</title>
-      <link>https://www.thecarjury.com/news/electric-car-sales-october-2026-tata-mahindra-mg/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/electric-car-sales-october-2026-tata-mahindra-mg/</guid>
-      <pubDate>Sun, 08 Nov 2026 19:07:18 +0530</pubDate>
-      <description>India&amp;#x27;s electric passenger vehicle registrations hit 37,049 units in October 2026, up 76.47% YoY, with Tata, Mahindra and MG leading the charge.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
