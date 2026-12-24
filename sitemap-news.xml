@@ -2,30 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/maruti-y2v-sub-4m-electric-suv-h2-2027-arena-tour/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:50:26+05:30</news:publication_date>
-      <news:title>Maruti's Y2V Sub-4m Electric SUV Lands H2 2027: First Arena EV, Tour Fleet Likely</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thecarjury.com/news/tata-sierra-foxconn-model-a-plus-madras-high-court-injunction/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T21:22:36+05:30</news:publication_date>
-      <news:title>Tata Sierra vs Foxconn Model A+: Madras HC Hands Tata Early Win on Design Copy Claim</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/toyota-innova-hycross-limo-launch-price-taxi-segment/</loc>
     <lastmod>2026-12-22</lastmod>
     <news:news>
