@@ -3,7 +3,7 @@
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://www.thecarjury.com/news/mahindra-beacon-spied-five-screens-digital-orvm/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
@@ -14,27 +14,15 @@
     </news:news>
   </url>
   <url>
-    <loc>https://www.thecarjury.com/news/mercedes-gle-gls-facelift-india-launch-january-7-2027/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <loc>https://www.thecarjury.com/news/mahindra-xev-9e-stiluxe-sixthsense-drive-pothole-detection/</loc>
+    <lastmod>2026-12-26</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-24T09:00:17+05:30</news:publication_date>
-      <news:title>Mercedes GLE And GLS Facelifts Land In India January 7, 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thecarjury.com/news/skoda-peaq-ev-spied-india-2027-launch/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T17:59:31+05:30</news:publication_date>
-      <news:title>Skoda Peaq Spied In India: The EV9 Rival Is Coming, But As A CBU</news:title>
+      <news:publication_date>2026-12-26T18:35:58+05:30</news:publication_date>
+      <news:title>Mahindra Says XEV 9e STILUXE Can Slow Down For Potholes On Its Own</news:title>
     </news:news>
   </url>
 </urlset>
