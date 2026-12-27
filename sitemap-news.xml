@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thecarjury.com/news/jsw-motors-second-car-launch-teaser-jaecoo-j5-icaur-v23/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T18:06:49+05:30</news:publication_date>
+      <news:title>JSW Motors Teases Second Car: Jaecoo J5 Or iCAUR V23 Next?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thecarjury.com/news/mahindra-beacon-spied-five-screens-digital-orvm/</loc>
     <lastmod>2026-12-26</lastmod>
     <news:news>
