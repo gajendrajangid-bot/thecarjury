@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 08:06:22 +0530</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:07:33 +0530</lastBuildDate>
+    <item>
+      <title>2027's 7-Seater Wave: Safari EV, Scorpio N Facelift, Carens Hybrid Lead the Charge</title>
+      <link>https://www.thecarjury.com/news/7-seater-launches-2027-mahindra-tata-maruti-renault/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/7-seater-launches-2027-mahindra-tata-maruti-renault/</guid>
+      <pubDate>Mon, 28 Dec 2026 18:07:27 +0530</pubDate>
+      <description>A roundup of the 3-row SUVs and MPVs lined up for India in 2027, from Tata Safari EV to Mahindra, Maruti and Renault models.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>JSW Motors Teases Second Car: Jaecoo J5 Or iCAUR V23 Next?</title>
       <link>https://www.thecarjury.com/news/jsw-motors-second-car-launch-teaser-jaecoo-j5-icaur-v23/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/mahindra-vision-s-nu-iq-10k-monthly-target/</guid>
       <pubDate>Fri, 13 Nov 2026 20:44:31 +0530</pubDate>
       <description>Mahindra plans 10,000 monthly sales for the Vision S, the first NU_IQ SUV, likely wearing a sub-4m Scorpio badge. Our verdict on the ambition.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Kia's Record October: Seltos Crosses 13,000 as Sorento and Syros Build Momentum</title>
-      <link>https://www.thecarjury.com/news/kia-india-sales-october-2026-seltos-sorento-syros/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/kia-india-sales-october-2026-seltos-sorento-syros/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:58:15 +0530</pubDate>
-      <description>Kia India posted its highest-ever monthly tally in October 2026 at 33,462 units, led by the new Seltos crossing 13,000 units for the first time.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>

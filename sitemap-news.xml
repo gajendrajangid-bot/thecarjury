@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thecarjury.com/news/7-seater-launches-2027-mahindra-tata-maruti-renault/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T18:07:27+05:30</news:publication_date>
+      <news:title>2027's 7-Seater Wave: Safari EV, Scorpio N Facelift, Carens Hybrid Lead the Charge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thecarjury.com/news/jsw-motors-second-car-launch-teaser-jaecoo-j5-icaur-v23/</loc>
     <lastmod>2026-12-27</lastmod>
     <news:news>
@@ -15,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.thecarjury.com/news/mahindra-xev-9e-stiluxe-sixthsense-drive-pothole-detection/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
