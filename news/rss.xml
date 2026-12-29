@@ -6,7 +6,15 @@
     <atom:link href="https://www.thecarjury.com/news/rss.xml" rel="self" type="application/rss+xml" />
     <description>News and verdicts on the Indian car market from The Car Jury.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:06:30 +0530</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 17:55:19 +0530</lastBuildDate>
+    <item>
+      <title>Mercedes Brings New GLB And Electric AMG GT To Bharat Mobility 2027</title>
+      <link>https://www.thecarjury.com/news/mercedes-bharat-mobility-2027-glb-amg-gt-ev/</link>
+      <guid isPermaLink="true">https://www.thecarjury.com/news/mercedes-bharat-mobility-2027-glb-amg-gt-ev/</guid>
+      <pubDate>Tue, 29 Dec 2026 17:55:13 +0530</pubDate>
+      <description>Mercedes-Benz India confirms five launches at Bharat Mobility 2027, headlined by the new GLB in 5 and 7-seat forms and the electric AMG GT 4-Door.</description>
+      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
+    </item>
     <item>
       <title>2027's 7-Seater Wave: Safari EV, Scorpio N Facelift, Carens Hybrid Lead the Charge</title>
       <link>https://www.thecarjury.com/news/7-seater-launches-2027-mahindra-tata-maruti-renault/</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://www.thecarjury.com/news/new-toyota-fortuner-spied-argentina-india-launch-2027/</guid>
       <pubDate>Sat, 14 Nov 2026 10:47:44 +0530</pubDate>
       <description>New Toyota Fortuner facelift spied testing in Argentina ahead of December 1 global debut in South Africa. India launch pushed to 2027.</description>
-      <author>noreply@thecarjury.com (Rajat Dewasi)</author>
-    </item>
-    <item>
-      <title>Mahindra Wants 10,000 Vision S SUVs A Month, And It Just Might Get There</title>
-      <link>https://www.thecarjury.com/news/mahindra-vision-s-nu-iq-10k-monthly-target/</link>
-      <guid isPermaLink="true">https://www.thecarjury.com/news/mahindra-vision-s-nu-iq-10k-monthly-target/</guid>
-      <pubDate>Fri, 13 Nov 2026 20:44:31 +0530</pubDate>
-      <description>Mahindra plans 10,000 monthly sales for the Vision S, the first NU_IQ SUV, likely wearing a sub-4m Scorpio badge. Our verdict on the ambition.</description>
       <author>noreply@thecarjury.com (Rajat Dewasi)</author>
     </item>
   </channel>
