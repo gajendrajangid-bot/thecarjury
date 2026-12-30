@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/7-seater-launches-2027-mahindra-tata-maruti-renault/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T18:07:27+05:30</news:publication_date>
-      <news:title>2027's 7-Seater Wave: Safari EV, Scorpio N Facelift, Carens Hybrid Lead the Charge</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/mercedes-bharat-mobility-2027-glb-amg-gt-ev/</loc>
     <lastmod>2026-12-29</lastmod>
     <news:news>
@@ -23,6 +11,18 @@
       </news:publication>
       <news:publication_date>2026-12-29T17:55:13+05:30</news:publication_date>
       <news:title>Mercedes Brings New GLB And Electric AMG GT To Bharat Mobility 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.thecarjury.com/news/renault-triber-turbo-cng-january-2027-launch/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T18:08:01+05:30</news:publication_date>
+      <news:title>Renault Triber Turbo CNG Confirmed For January 2027: A Factory-Fit First</news:title>
     </news:news>
   </url>
   <url>
