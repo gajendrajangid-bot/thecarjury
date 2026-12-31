@@ -2,18 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://www.thecarjury.com/news/mercedes-bharat-mobility-2027-glb-amg-gt-ev/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T17:55:13+05:30</news:publication_date>
-      <news:title>Mercedes Brings New GLB And Electric AMG GT To Bharat Mobility 2027</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://www.thecarjury.com/news/renault-triber-turbo-cng-january-2027-launch/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
@@ -26,8 +14,20 @@
     </news:news>
   </url>
   <url>
+    <loc>https://www.thecarjury.com/news/tata-curvv-icng-spied-2027-launch/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T18:10:40+05:30</news:publication_date>
+      <news:title>Tata Curvv i-CNG Spied: The Lifeline a Slow-Selling SUV Coupe Needs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thecarjury.com/news/tata-safari-ev-spied-uncamouflaged-tvc-shoot-january-2027-launch/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <news:news>
       <news:publication>
         <news:name>The Car Jury</news:name>
