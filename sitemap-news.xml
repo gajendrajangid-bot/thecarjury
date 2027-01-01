@@ -2,6 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.thecarjury.com/news/mahindra-beacon-digital-orvm-spy-shots-19-inch-alloys/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>The Car Jury</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T17:49:39+05:30</news:publication_date>
+      <news:title>Mahindra Beacon Spy Shots: Digital ORVMs And 19-Inch Alloys Ahead Of Jan 11 Launch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.thecarjury.com/news/renault-triber-turbo-cng-january-2027-launch/</loc>
     <lastmod>2026-12-30</lastmod>
     <news:news>
@@ -23,18 +35,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T18:10:40+05:30</news:publication_date>
       <news:title>Tata Curvv i-CNG Spied: The Lifeline a Slow-Selling SUV Coupe Needs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.thecarjury.com/news/tata-safari-ev-spied-uncamouflaged-tvc-shoot-january-2027-launch/</loc>
-    <lastmod>2026-12-31</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>The Car Jury</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:52:45+05:30</news:publication_date>
-      <news:title>Tata Safari EV Spied Naked on TVC Shoot, January 2027 Launch Locked In</news:title>
     </news:news>
   </url>
 </urlset>
